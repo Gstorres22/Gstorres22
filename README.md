@@ -45,12 +45,12 @@ class GabrielTorres:
 <!-- Esta seção é atualizada automaticamente pelo workflow .github/workflows/update-readme.yml -->
 <!-- REPOS:START -->
 <p align="center">
+<a href="https://github.com/Gstorres22/control_bot_vs_code"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gstorres22&repo=control_bot_vs_code&theme=tokyonight&hide_border=true&border_radius=10" alt="control_bot_vs_code" /></a>
 <a href="https://github.com/Gstorres22/tech_challenge_churn"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gstorres22&repo=tech_challenge_churn&theme=tokyonight&hide_border=true&border_radius=10" alt="tech_challenge_churn" /></a>
 <a href="https://github.com/Gstorres22/Fluxo_agentico_mcp_b3"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gstorres22&repo=Fluxo_agentico_mcp_b3&theme=tokyonight&hide_border=true&border_radius=10" alt="Fluxo_agentico_mcp_b3" /></a>
 <a href="https://github.com/Gstorres22/treinamento_github"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gstorres22&repo=treinamento_github&theme=tokyonight&hide_border=true&border_radius=10" alt="treinamento_github" /></a>
 <a href="https://github.com/Gstorres22/BMAD-modelo"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gstorres22&repo=BMAD-modelo&theme=tokyonight&hide_border=true&border_radius=10" alt="BMAD-modelo" /></a>
 <a href="https://github.com/Gstorres22/Gtorres_rep"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gstorres22&repo=Gtorres_rep&theme=tokyonight&hide_border=true&border_radius=10" alt="Gtorres_rep" /></a>
-<a href="https://github.com/Gstorres22/Projetos_dataScience"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gstorres22&repo=Projetos_dataScience&theme=tokyonight&hide_border=true&border_radius=10" alt="Projetos_dataScience" /></a>
 </p>
 <!-- REPOS:END -->
 
